@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submission Form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Submission Form</h1>
+        <h3>Please fill in the following information:</h3>
+        <form class="contact" id="pdf_form">
+            <div class="grid">
+                <input class="txt" type="text" name="name" placeholder="Name" required>
+                <input class="txt" type="text" name="age" placeholder="Age" required>
+                <input class="txt" type="text" name="profession" placeholder="Profession" required>
+                <input class="txt" type="email" name="email" placeholder="Email" required>
+                <input class="txt" type="date" name="date" required>
+            </div>
+
+            <textarea name="message" id="message" placeholder="Subject" required></textarea>
+        </form>
+
+        <button id="downloadPDF" type="button">Send</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
